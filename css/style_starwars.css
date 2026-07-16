@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+ID:wght@100..400&family=Poller+One&family=Press+Start+2P&family=Smooch+Sans:wght@100..900&family=Yuyu+Short&display=swap');
+
+body {
+    background-image: url(/src/bg/sky.jpg);
+    font-family: 'Poller One', sans-serif;
+    color: #eedb00;
+    background-attachment: fixed;
+}
+
+* {
+    margin: 0;
+}
+
+header {
+    background-color: rgba(192, 192, 192, 0.4);
+    border-radius: 15px;
+}
+
+ul {
+    list-style: none;
+}
+
+footer {
+    background-color: rgba(192, 192, 192, 0.4);
+    border-radius: 15px;
+    clear: both;
+    height: 6rem;
+    margin-top: 1rem;
+}
+
+
+
+header nav {
+    position: fixed;
+    top: 5px;
+    left: 40px;
+}
+
+nav ul li, footer .button{
+    display: inline-block;
+    margin: 5px;
+    padding: 7px;
+    border-radius: 7px;
+    border: 1px solid black;
+    background-color: darkred;
+    cursor: pointer;
+    font-size: 1em;
+    color: #eedb00;
+    font-family: 'Poller One', sans-serif;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3em;
+    padding: 0.5em
+}
+
+.left {
+    float: left;
+    height: 400px;
+    width: 400px;
+}
+.left img {
+    height: 100%;
+    width: 100%;
+}
+.right {
+    float: right;
+    max-height: 790px;
+    max-width: 750px;
+    border-radius: 15px;
+    border: 1px solid #eedb00;
+    margin-bottom: 50px;
+    margin-top: 10px;
+}
+.right img {
+    text-align: center;
+    display: inline-block;
+    width: 245px;
+    height: 245px;
+
+}
+.right .hello{
+    text-align: center;
+}
+
+.description, .right .hello {
+    font-size: 2em;
+    letter-spacing: 5px;
+    text-align: center;
+    margin: 0 5px;
+    color: rgb(238 219 6 / 0.7);
+}
+/*footer .button .mail{*/
+/*    color: #eedb00;*/
+/*}*/
