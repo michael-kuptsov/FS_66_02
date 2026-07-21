@@ -68,23 +68,24 @@ h1 {
     width: 100%;
 
 }
-.right {
-    float: right;
-    width: 50%;
-    border-radius: 0 0 16px 16px;
-    border: 1px solid #eedb00;
-    margin-bottom: 50px;
-    margin-top: 10px;
-    margin-left: 5px;
-    overflow: hidden;
-}
-.right img {
-    width: 32.8%;
-    padding-left: 1px;
-}
-.right .hello{
-    text-align: center;
-}
+
+/*.right {*/
+/*    float: right;*/
+/*    width: 50%;*/
+/*    border-radius: 0 0 16px 16px;*/
+/*    border: 1px solid #eedb00;*/
+/*    margin-bottom: 50px;*/
+/*    margin-top: 10px;*/
+/*    margin-left: 5px;*/
+/*    overflow: hidden;*/
+/*}*/
+/*.right img {*/
+/*    width: 32.8%;*/
+/*    padding-left: 1px;*/
+/*}*/
+/*.right .hello{*/
+/*    text-align: center;*/
+/*}*/
 
 .description, .right .hello {
     font-size: 2em;
