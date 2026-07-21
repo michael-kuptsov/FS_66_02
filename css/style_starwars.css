@@ -54,43 +54,73 @@ h1 {
     font-size: 3em;
     padding: 0.5em
 }
+main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+main .right {
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+main .right img {
+    width: 33.33%;
+}
 
 .left {
-    float: left;
-    height: 400px;
-    width: 400px;
-}
-.left img {
-    height: 100%;
-    width: 100%;
-}
-.right {
-    float: right;
-    max-height: 790px;
-    max-width: 750px;
-    border-radius: 15px;
-    border: 1px solid #eedb00;
-    margin-bottom: 50px;
-    margin-top: 10px;
-}
-.right img {
-    text-align: center;
-    display: inline-block;
-    width: 245px;
-    height: 245px;
-
-}
-.right .hello{
-    text-align: center;
+    width: 25%;
 }
 
-.description, .right .hello {
-    font-size: 2em;
-    letter-spacing: 5px;
-    text-align: center;
-    margin: 0 5px;
-    color: rgb(238 219 6 / 0.7);
-}
-/*footer .button .mail{*/
-/*    color: #eedb00;*/
+/*main {*/
+/*    display: flex;*/
+/*    flex-direction: row;*/
+/*    justify-content: center;*/
+/*    align-items: center;*/
+
 /*}*/
+
+
+/*.left {*/
+/*    width: 25%;*/
+/*}*/
+/*.left img {*/
+/*    box-shadow: 0.6rem 0.6rem 0.6rem gray;*/
+/*    width: 100%;*/
+/*}*/
+/*.right {*/
+/*    width: 50%;*/
+/*    display: flex;*/
+/*    flex-direction: row;*/
+/*    flex-wrap: wrap;*/
+
+/*    !*width: 50%;*!*/
+/*    !*border-radius: 0 0 16px 16px;*!*/
+/*    !*border: 1px solid #eedb00;*!*/
+/*    !*margin-bottom: 50px;*!*/
+/*    !*margin-top: 10px;*!*/
+
+/*}*/
+/*!*.right img {*!*/
+/*!*    text-align: center;*!*/
+/*!*    display: inline-block;*!*/
+/*!*    width: 30%;*!*/
+/*!*    border-radius: 0 0 16px 16px;*!*/
+
+/*!*}*!*/
+/*.right .hello{*/
+/*    text-align: center;*/
+/*}*/
+
+/*.description, .right .hello {*/
+/*    font-size: 2em;*/
+/*    letter-spacing: 5px;*/
+/*    text-align: center;*/
+/*    margin: 0 5px;*/
+/*    color: rgb(238 219 6 / 0.7);*/
+/*}*/
+/*!*footer .button .mail{*!*/
+/*!*    color: #eedb00;*!*/
+/*!*}*!*/
