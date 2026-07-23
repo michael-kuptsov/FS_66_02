@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: 'Roboto Condensed', sans-serif;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    background-color: #988d8d;
+}
+
+.jumbotron {
+    height: 35em;
+    background-image: url(../img/jumbotron.jpg);
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px black;
+    background-size: cover;
+    color: whitesmoke;
+    text-shadow: 0.3em 0.3em 0.3em black;
+    /*background-position: center;*/
+    /*background-repeat: no-repeat;*/
+}
+
+.jumbotron h1 {
+    font-size: 5em;
+}
+
+.jumbotron a {
+    border: 1px solid black;
+    box-shadow: 3px 3px 3px black;
+    margin-top: 2em;
+}
+
